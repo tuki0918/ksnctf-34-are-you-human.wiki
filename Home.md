@@ -10,6 +10,7 @@ pip3 install jupyter
 pip3 install numpy
 pip3 install matplotlib
 pip3 install pillow
+pip3 install pandas
 
 brew tap brewsci/bio
 brew install opencv
